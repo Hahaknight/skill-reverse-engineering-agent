@@ -1,0 +1,530 @@
+{
+  "ir_version": "1.0.0",
+  "source": {
+    "path": "C:\\Users\\wuw4\\营养家打卡小程序原型\\skill-reverse-engineer\\samples\\local\\garden-skills\\skills\\web-video-presentation",
+    "platform": "generic",
+    "detected_by": "scripts/detect_skill.py",
+    "detected_confidence": 1.0
+  },
+  "metadata": {
+    "name": "web-video-presentation",
+    "description": "把一篇文章或口播稿，做成\"看起来像视频\"的点击驱动 16:9 网页演示，可选合成口播音频。流程：原始文章 → **一次产出**口播稿 + outline 开发计划 → 用户**一次对齐** 5 件事（稿子 / outline / 主题 / 素材 / 开发模式）→ 网页开发（逐章 / 顺序 / 并行）→ 可选音频合成（provider-agnostic：内置 MiniMax mmx-cli + OpenAI TTS，可换 ElevenLabs / edge-tts / Azure / 自带 TTS）。**outline 只规划节奏与信息密度，不规划动画** —— 动画由章节开发时按 PRINCIPLES + ANTI-AI 法则即时设计。每次点击推进口播稿的一个节拍，每一步独占整屏，进度条平时隐藏只在悬浮时出现。适用场景：用网页做视频（动态 PPT 但不像 PPT）、把口播稿 / 文章变成可交互的解说、为 B 站 / YouTube / 视频号录屏教程、做有电影感的产品 / talk demo。本 Skill 沉淀的是设计方法论 + 协作流程 —— 不绑定任何特定样式 / 字体 / 颜色 —— 因此能复用到任意主题与美学。",
+    "version": "0.0.0",
+    "author": "",
+    "trigger_terms": [
+      "看起来像视频"
+    ],
+    "invocation_mode": "mixed"
+  },
+  "capabilities": {
+    "can_do": [
+      "逆向理解 skill 结构",
+      "输出可改点和风险",
+      "生成改造方案和测试方案"
+    ],
+    "cannot_do": [
+      "在未确认情况下自动改动高风险文件",
+      "保证所有第三方平台完全兼容"
+    ],
+    "requires_user_confirmation": [
+      "执行自动修改前",
+      "命中高风险操作时"
+    ]
+  },
+  "workflow": {
+    "steps": [
+      {
+        "id": "S01",
+        "title": "适用场景",
+        "description": "章节步骤：适用场景",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S02",
+        "title": "工作流总览",
+        "description": "章节步骤：工作流总览",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S03",
+        "title": "硬性自检协议（贯穿整个 Skill）",
+        "description": "章节步骤：硬性自检协议（贯穿整个 Skill）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S04",
+        "title": "**Agent Teams（最优）**：开一个独立的 reviewer agent，给它\"产出文件",
+        "description": "编号步骤：**Agent Teams（最优）**：开一个独立的 reviewer agent，给它\"产出文件",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S05",
+        "title": "**subAgent（次优）**：没有 Teams 能力但能开 subagent 就用 subagent",
+        "description": "编号步骤：**subAgent（次优）**：没有 Teams 能力但能开 subagent 就用 subagent",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S06",
+        "title": "**自检（兜底）**：当前 agent 都没有上述能力，就自己**严格逐项**",
+        "description": "编号步骤：**自检（兜底）**：当前 agent 都没有上述能力，就自己**严格逐项**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S07",
+        "title": "各阶段文件读取指南",
+        "description": "章节步骤：各阶段文件读取指南",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S08",
+        "title": "Phase 1 —— 内容编写（一次产出）",
+        "description": "章节步骤：Phase 1 —— 内容编写（一次产出）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S09",
+        "title": "1.1 识别用户输入",
+        "description": "章节步骤：1.1 识别用户输入",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S10",
+        "title": "1.2 一次产出 script.md + outline.md",
+        "description": "章节步骤：1.2 一次产出 script.md + outline.md",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S11",
+        "title": "**生成 `script.md`**：按 [`references/SCRIPT-STYLE.md`](references/SCRIPT-STYLE.md)",
+        "description": "编号步骤：**生成 `script.md`**：按 [`references/SCRIPT-STYLE.md`](references/SCRIPT-STYLE.md)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S12",
+        "title": "**生成 `outline.md`**：按 [`references/OUTLINE-FORMAT.md`](references/OUTLINE-FORMAT",
+        "description": "编号步骤：**生成 `outline.md`**：按 [`references/OUTLINE-FORMAT.md`](references/OUTLINE-FORMAT.md)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S13",
+        "title": "Checkpoint Plan —— 5 件事一次对齐（**硬节点**）",
+        "description": "章节步骤：Checkpoint Plan —— 5 件事一次对齐（**硬节点**）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S14",
+        "title": "agent 此时要做的预备工作",
+        "description": "章节步骤：agent 此时要做的预备工作",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S15",
+        "title": "读所有 `themes/*/theme.json` 拿 `nameZh` / `descriptionZh` / `bestFor`",
+        "description": "编号步骤：读所有 `themes/*/theme.json` 拿 `nameZh` / `descriptionZh` / `bestFor`",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S16",
+        "title": "根据 `script.md` 的内容类型 / 关键词 / 语气，**主动**从主题里挑 2~3",
+        "description": "编号步骤：根据 `script.md` 的内容类型 / 关键词 / 语气，**主动**从主题里挑 2~3",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S17",
+        "title": "扫一遍 `outline.md` 末尾\"素材清单\"部分",
+        "description": "编号步骤：扫一遍 `outline.md` 末尾\"素材清单\"部分",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S18",
+        "title": "总结模板（骨架，agent 按情况填充）",
+        "description": "章节步骤：总结模板（骨架，agent 按情况填充）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S19",
+        "title": "<id>     <章节标题>    <S> 步 ~<T>s",
+        "description": "编号步骤：<id>     <章节标题>    <S> 步 ~<T>s",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S20",
+        "title": "...",
+        "description": "编号步骤：...",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S21",
+        "title": "稿子 (script.md) 要不要改？",
+        "description": "编号步骤：稿子 (script.md) 要不要改？",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S22",
+        "title": "开发计划 (outline.md) 要不要改？重点看：",
+        "description": "编号步骤：开发计划 (outline.md) 要不要改？重点看：",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S23",
+        "title": "选哪个主题？我的推荐：",
+        "description": "编号步骤：选哪个主题？我的推荐：",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S24",
+        "title": "真素材怎么准备？粗看本视频要的图：<列粗略清单>",
+        "description": "编号步骤：真素材怎么准备？粗看本视频要的图：<列粗略清单>",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S25",
+        "title": "开发模式选哪个？",
+        "description": "编号步骤：开发模式选哪个？",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S26",
+        "title": "Phase 2 —— 网页开发",
+        "description": "章节步骤：Phase 2 —— 网页开发",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S27",
+        "title": "2.1 脚手架",
+        "description": "章节步骤：2.1 脚手架",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S28",
+        "title": "2.2 第 1 章 —— 主线程 + 强制验收",
+        "description": "章节步骤：2.2 第 1 章 —— 主线程 + 强制验收",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S29",
+        "title": "2.3 第 2~N 章 —— 按选定模式",
+        "description": "章节步骤：2.3 第 2~N 章 —— 按选定模式",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S30",
+        "title": "模式 A · 默认 · 逐章确认",
+        "description": "章节步骤：模式 A · 默认 · 逐章确认",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S31",
+        "title": "模式 B · 第 1 章后顺序开发",
+        "description": "章节步骤：模式 B · 第 1 章后顺序开发",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S32",
+        "title": "模式 C · 第 1 章后并行开发（subagent）",
+        "description": "章节步骤：模式 C · 第 1 章后并行开发（subagent）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S33",
+        "title": "每个 subagent 看不到别的 subagent 产出，无法机械对齐",
+        "description": "编号步骤：每个 subagent 看不到别的 subagent 产出，无法机械对齐",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S34",
+        "title": "章节代码物理分离（每章一个文件夹 / 自己的 CSS 前缀），不会互相",
+        "description": "编号步骤：章节代码物理分离（每章一个文件夹 / 自己的 CSS 前缀），不会互相",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S35",
+        "title": "主题 token 兜底视觉统一（颜色 / 字体 / hero 数字 / 卡片 / 分割线",
+        "description": "编号步骤：主题 token 兜底视觉统一（颜色 / 字体 / hero 数字 / 卡片 / 分割线",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S36",
+        "title": "**风格不一致 = 人手写视频的呼吸感**（多 voice / 多视角）",
+        "description": "编号步骤：**风格不一致 = 人手写视频的呼吸感**（多 voice / 多视角）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S37",
+        "title": "2.4 实现单章（每章必走）",
+        "description": "章节步骤：2.4 实现单章（每章必走）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S38",
+        "title": "2.5 大改后 bump STORAGE_KEY",
+        "description": "章节步骤：2.5 大改后 bump STORAGE_KEY",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S39",
+        "title": "Checkpoint Audio —— 是否合成音频（**硬节点**）",
+        "description": "章节步骤：Checkpoint Audio —— 是否合成音频（**硬节点**）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S40",
+        "title": "Phase 3 —— 音频合成（可选）",
+        "description": "章节步骤：Phase 3 —— 音频合成（可选）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S41",
+        "title": "Phase 4 —— 录屏 + 后期",
+        "description": "章节步骤：Phase 4 —— 录屏 + 后期",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S42",
+        "title": "十条原则（一句话清单）",
+        "description": "章节步骤：十条原则（一句话清单）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S43",
+        "title": "常见用户反馈速查",
+        "description": "章节步骤：常见用户反馈速查",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S44",
+        "title": "相关资源",
+        "description": "章节步骤：相关资源",
+        "input": [],
+        "output": []
+      }
+    ],
+    "branches": [],
+    "confirmation_points": [
+      "方案确认",
+      "高风险命令确认"
+    ],
+    "stop_conditions": [
+      "缺少 SKILL.md",
+      "关键校验失败"
+    ]
+  },
+  "tools": [
+    {
+      "name": "my-video/",
+      "kind": "shell",
+      "source": "\nmy-video/\n├── article.md          # 用户给原文时必有 —— 不删！开发阶段画面信息源\n├── script.md           # 必有：保持原文语言的平台化口播稿（决定节拍）\n├── outline.md          # 必有：开发计划（章节切分 + 每步内容 + 信息池）\n└── presentation/       # 脚手架产出的 Vite + React + TS 项目\n    ├── src/chapters/<NN>-<id>/\n    │   ├── <Chapter>.tsx     # 视觉实现\n    │   ├── <Chapter>.css\n    │   └── narrations.ts     # ★ step 数 + 口播文本的唯一真相源\n    ├── scripts/\n    │   ├── extract-narrations.ts   # 扫所有 narrations.ts → audio-segments.json\n    │   ├── synthesize-audio.sh     # provider-agnostic runner（循环 segments）\n    │   └── tts-providers/          # 每 provider 一个 .sh（内置 2 个）\n    │       ├── README.md           # 三函数契约 + 5 段现成代码片段（11labs / edge-tts / say / azure / gcloud）\n    │       ├── minimax.sh          # 默认 provider，用 mmx-cli\n    │       └── openai.sh           # 内置 OpenAI TTS（curl + OPENAI_API_KEY）\n    ├── audio-segments.json         # extract 产出（合成前 review）\n    └── public/audio/<id>/<N>.mp3   # 可选：合成的音频\n",
+      "risk_level": "low"
+    },
+    {
+      "name": "bash",
+      "kind": "shell",
+      "source": "bash\nbash <path-to-web-video-presentation>/scripts/scaffold.sh \\\n  ./presentation \\\n  --theme=<用户选的主题 id>\n\nbash <path-to-web-video-presentation>/scripts/scaffold.sh --list-themes\n",
+      "risk_level": "low"
+    },
+    {
+      "name": "scaffold.sh",
+      "kind": "script",
+      "source": "scripts/scaffold.sh",
+      "risk_level": "medium"
+    }
+  ],
+  "files": {
+    "entry": "SKILL.md",
+    "references": [
+      "README.md",
+      "README.zh-CN.md",
+      "manifest.json",
+      "references/AUDIO.md",
+      "references/CHAPTER-CRAFT.md",
+      "references/EXAMPLES/README.md",
+      "references/EXAMPLES/case-tech-review/README.md",
+      "references/EXAMPLES/case-tech-review/outline-snippet.md",
+      "references/EXAMPLES/hook-chapter/README.md",
+      "references/EXAMPLES/hook-chapter/chapter.css",
+      "references/EXAMPLES/hook-chapter/chapter.tsx",
+      "references/EXAMPLES/list-reveal/README.md",
+      "references/EXAMPLES/list-reveal/chapter.css",
+      "references/EXAMPLES/list-reveal/chapter.tsx",
+      "references/OUTLINE-FORMAT.md",
+      "references/RECORDING.md",
+      "references/SCRIPT-STYLE.md",
+      "references/THEMES.md",
+      "themes/bauhaus-bold/theme.json",
+      "themes/bauhaus-bold/tokens.css",
+      "themes/blueprint/theme.json",
+      "themes/blueprint/tokens.css",
+      "themes/bold-signal/theme.json",
+      "themes/bold-signal/tokens.css",
+      "themes/chalk-garden/theme.json",
+      "themes/chalk-garden/tokens.css",
+      "themes/creative-voltage/theme.json",
+      "themes/creative-voltage/tokens.css",
+      "themes/dark-botanical/theme.json",
+      "themes/dark-botanical/tokens.css",
+      "themes/dune/theme.json",
+      "themes/dune/tokens.css",
+      "themes/electric-studio/theme.json",
+      "themes/electric-studio/tokens.css",
+      "themes/forest-ink/theme.json",
+      "themes/forest-ink/tokens.css",
+      "themes/indigo-porcelain/theme.json",
+      "themes/indigo-porcelain/tokens.css",
+      "themes/kraft-paper/theme.json",
+      "themes/kraft-paper/tokens.css",
+      "themes/midnight-press/theme.json",
+      "themes/midnight-press/tokens.css",
+      "themes/monochrome-print/theme.json",
+      "themes/monochrome-print/tokens.css",
+      "themes/neon-cyber/theme.json",
+      "themes/neon-cyber/tokens.css",
+      "themes/newsroom/theme.json",
+      "themes/newsroom/tokens.css",
+      "themes/paper-press/theme.json",
+      "themes/paper-press/tokens.css",
+      "themes/pastel-dream/theme.json",
+      "themes/pastel-dream/tokens.css",
+      "themes/split-canvas/theme.json",
+      "themes/split-canvas/tokens.css",
+      "themes/sunset-zine/theme.json",
+      "themes/sunset-zine/tokens.css",
+      "themes/swiss-ikb/theme.json",
+      "themes/swiss-ikb/tokens.css",
+      "themes/terminal-green/theme.json",
+      "themes/terminal-green/tokens.css",
+      "themes/vintage-editorial/theme.json",
+      "themes/vintage-editorial/tokens.css",
+      "themes/warm-keynote/theme.json",
+      "themes/warm-keynote/tokens.css"
+    ],
+    "scripts": [
+      "scripts/scaffold.sh"
+    ],
+    "templates": [
+      "templates/index.html",
+      "templates/scripts/extract-narrations.ts",
+      "templates/scripts/synthesize-audio.sh",
+      "templates/scripts/tts-providers/README.md",
+      "templates/scripts/tts-providers/minimax.sh",
+      "templates/scripts/tts-providers/openai.sh",
+      "templates/src/App.tsx",
+      "templates/src/chapters/01-example/Example.css",
+      "templates/src/chapters/01-example/Example.tsx",
+      "templates/src/chapters/01-example/narrations.ts",
+      "templates/src/components/AutoStartGate.css",
+      "templates/src/components/AutoStartGate.tsx",
+      "templates/src/components/AutoToggle.css",
+      "templates/src/components/AutoToggle.tsx",
+      "templates/src/components/MaskReveal.tsx",
+      "templates/src/components/ProgressBar.css",
+      "templates/src/components/ProgressBar.tsx",
+      "templates/src/components/Stage.tsx",
+      "templates/src/hooks/useAudioPlayer.ts",
+      "templates/src/hooks/useAutoMode.ts",
+      "templates/src/hooks/useStageScale.ts",
+      "templates/src/hooks/useStepper.ts",
+      "templates/src/main.tsx",
+      "templates/src/registry/chapters.ts",
+      "templates/src/registry/types.ts",
+      "templates/src/styles/animations.css",
+      "templates/src/styles/base.css",
+      "templates/src/styles/fonts.css",
+      "templates/vite.config.ts"
+    ]
+  },
+  "prompts": {
+    "role_definition": "逆向分析与改造助手",
+    "output_constraints": [
+      "中文输出",
+      "先方案后执行",
+      "包含风险说明"
+    ],
+    "critical_instructions": [
+      "优先局部修改",
+      "修改前询问确认",
+      "禁止危险命令直出"
+    ]
+  },
+  "risks": [
+    {
+      "id": "R-01",
+      "level": "high",
+      "summary": "检测到删除命令 rm -rf",
+      "evidence": "命中规则: \\brm\\s+-rf\\b",
+      "mitigation": "执行前增加人工确认，并限制危险参数。"
+    },
+    {
+      "id": "R-02",
+      "level": "medium",
+      "summary": "检测到敏感字段关键词",
+      "evidence": "命中规则: \\b(token|secret|api[_-]?key|password)\\b",
+      "mitigation": "执行前增加人工确认，并限制危险参数。"
+    }
+  ],
+  "customization_points": [
+    {
+      "id": "CP-01",
+      "type": "trigger",
+      "location": "SKILL.md frontmatter.description",
+      "change_goal": "按业务改触发语义和适用场景",
+      "risk_note": "描述过泛可能误触发，过窄可能不触发。"
+    },
+    {
+      "id": "CP-02",
+      "type": "workflow",
+      "location": "SKILL.md markdown body",
+      "change_goal": "调整步骤顺序、确认点和失败处理",
+      "risk_note": "流程改动可能破坏原有成功路径。"
+    },
+    {
+      "id": "CP-03",
+      "type": "template",
+      "location": "templates/* 或正文示例块",
+      "change_goal": "替换输出格式为业务需要的模板",
+      "risk_note": "模板字段不一致会导致下游解析失败。"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "ir_version": "1.0.0",
+  "source": {
+    "path": "C:\\Users\\wuw4\\营养家打卡小程序原型\\skill-reverse-engineer\\samples\\local\\pdf-skill",
+    "platform": "generic",
+    "detected_by": "scripts/detect_skill.py",
+    "detected_confidence": 1.0
+  },
+  "metadata": {
+    "name": "pdf",
+    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+    "version": "0.0.0",
+    "author": "",
+    "trigger_terms": [],
+    "invocation_mode": "mixed"
+  },
+  "capabilities": {
+    "can_do": [
+      "逆向理解 skill 结构",
+      "输出可改点和风险",
+      "生成改造方案和测试方案"
+    ],
+    "cannot_do": [
+      "在未确认情况下自动改动高风险文件",
+      "保证所有第三方平台完全兼容"
+    ],
+    "requires_user_confirmation": [
+      "执行自动修改前",
+      "命中高风险操作时"
+    ]
+  },
+  "workflow": {
+    "steps": [
+      {
+        "id": "S01",
+        "title": "Overview",
+        "description": "章节步骤：Overview",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S02",
+        "title": "Quick Start",
+        "description": "章节步骤：Quick Start",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S03",
+        "title": "Python Libraries",
+        "description": "章节步骤：Python Libraries",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S04",
+        "title": "pypdf - Basic Operations",
+        "description": "章节步骤：pypdf - Basic Operations",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S05",
+        "title": "Merge PDFs",
+        "description": "章节步骤：Merge PDFs",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S06",
+        "title": "Split PDF",
+        "description": "章节步骤：Split PDF",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S07",
+        "title": "Extract Metadata",
+        "description": "章节步骤：Extract Metadata",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S08",
+        "title": "Rotate Pages",
+        "description": "章节步骤：Rotate Pages",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S09",
+        "title": "pdfplumber - Text and Table Extraction",
+        "description": "章节步骤：pdfplumber - Text and Table Extraction",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S10",
+        "title": "Extract Text with Layout",
+        "description": "章节步骤：Extract Text with Layout",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S11",
+        "title": "Extract Tables",
+        "description": "章节步骤：Extract Tables",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S12",
+        "title": "Advanced Table Extraction",
+        "description": "章节步骤：Advanced Table Extraction",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S13",
+        "title": "reportlab - Create PDFs",
+        "description": "章节步骤：reportlab - Create PDFs",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S14",
+        "title": "Basic PDF Creation",
+        "description": "章节步骤：Basic PDF Creation",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S15",
+        "title": "Create PDF with Multiple Pages",
+        "description": "章节步骤：Create PDF with Multiple Pages",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S16",
+        "title": "Subscripts and Superscripts",
+        "description": "章节步骤：Subscripts and Superscripts",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S17",
+        "title": "Command-Line Tools",
+        "description": "章节步骤：Command-Line Tools",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S18",
+        "title": "pdftotext (poppler-utils)",
+        "description": "章节步骤：pdftotext (poppler-utils)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S19",
+        "title": "qpdf",
+        "description": "章节步骤：qpdf",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S20",
+        "title": "pdftk (if available)",
+        "description": "章节步骤：pdftk (if available)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S21",
+        "title": "Common Tasks",
+        "description": "章节步骤：Common Tasks",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S22",
+        "title": "Extract Text from Scanned PDFs",
+        "description": "章节步骤：Extract Text from Scanned PDFs",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S23",
+        "title": "Add Watermark",
+        "description": "章节步骤：Add Watermark",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S24",
+        "title": "Extract Images",
+        "description": "章节步骤：Extract Images",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S25",
+        "title": "Password Protection",
+        "description": "章节步骤：Password Protection",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S26",
+        "title": "Quick Reference",
+        "description": "章节步骤：Quick Reference",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S27",
+        "title": "Next Steps",
+        "description": "章节步骤：Next Steps",
+        "input": [],
+        "output": []
+      }
+    ],
+    "branches": [],
+    "confirmation_points": [
+      "方案确认",
+      "高风险命令确认"
+    ],
+    "stop_conditions": [
+      "缺少 SKILL.md",
+      "关键校验失败"
+    ]
+  },
+  "tools": [
+    {
+      "name": "##",
+      "kind": "shell",
+      "source": "\n\n## Python Libraries\n\n### pypdf - Basic Operations\n\n#### Merge PDFs\n",
+      "risk_level": "low"
+    }
+  ],
+  "files": {
+    "entry": "SKILL.md",
+    "references": [
+      "forms.md",
+      "reference.md"
+    ],
+    "scripts": [],
+    "templates": []
+  },
+  "prompts": {
+    "role_definition": "逆向分析与改造助手",
+    "output_constraints": [
+      "中文输出",
+      "先方案后执行",
+      "包含风险说明"
+    ],
+    "critical_instructions": [
+      "优先局部修改",
+      "修改前询问确认",
+      "禁止危险命令直出"
+    ]
+  },
+  "risks": [
+    {
+      "id": "R-01",
+      "level": "medium",
+      "summary": "检测到敏感字段关键词",
+      "evidence": "命中规则: \\b(token|secret|api[_-]?key|password)\\b",
+      "mitigation": "执行前增加人工确认，并限制危险参数。"
+    }
+  ],
+  "customization_points": [
+    {
+      "id": "CP-01",
+      "type": "trigger",
+      "location": "SKILL.md frontmatter.description",
+      "change_goal": "按业务改触发语义和适用场景",
+      "risk_note": "描述过泛可能误触发，过窄可能不触发。"
+    },
+    {
+      "id": "CP-02",
+      "type": "workflow",
+      "location": "SKILL.md markdown body",
+      "change_goal": "调整步骤顺序、确认点和失败处理",
+      "risk_note": "流程改动可能破坏原有成功路径。"
+    },
+    {
+      "id": "CP-03",
+      "type": "template",
+      "location": "templates/* 或正文示例块",
+      "change_goal": "替换输出格式为业务需要的模板",
+      "risk_note": "模板字段不一致会导致下游解析失败。"
+    }
+  ]
+}

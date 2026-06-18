@@ -1,0 +1,402 @@
+{
+  "ir_version": "1.0.0",
+  "source": {
+    "path": "C:\\Users\\wuw4\\营养家打卡小程序原型\\skill-reverse-engineer\\samples\\local\\garden-skills\\skills\\beautiful-article",
+    "platform": "generic",
+    "detected_by": "scripts/detect_skill.py",
+    "detected_confidence": 1.0
+  },
+  "metadata": {
+    "name": "beautiful-article",
+    "description": "把用户提供的素材（网页 URL / PDF / DOCX / Markdown / 纯文本 / 截图 / 粘贴材料）编辑、设计成一篇美丽的、可离线打开和分享的**单文件 HTML 网页文章**。基于 reacticle 组件协议：不手写裸 HTML/CSS，而用语义组件 + 受主题约束的 Raw 自由层；按 source→规划→双确认→生成→终审→修复的小型 harness 流程推进，默认 100% 信息保留的长文。触发场景：把 URL/PDF/DOCX/文章做成网页文章 / 长文 / briefing / 解释文 / 视觉文章 / 教程 / 审阅复盘 / 方案分析，'render this as a beautiful web article / 把这篇做成网页文章 / 生成一篇可分享的 HTML 长文 / reacticle 文章'。只生成文章，不生成后台、表单、dashboard、产品原型或通用 Web App。",
+    "version": "0.0.0",
+    "author": "",
+    "trigger_terms": [],
+    "invocation_mode": "mixed"
+  },
+  "capabilities": {
+    "can_do": [
+      "逆向理解 skill 结构",
+      "输出可改点和风险",
+      "生成改造方案和测试方案"
+    ],
+    "cannot_do": [
+      "在未确认情况下自动改动高风险文件",
+      "保证所有第三方平台完全兼容"
+    ],
+    "requires_user_confirmation": [
+      "执行自动修改前",
+      "命中高风险操作时"
+    ]
+  },
+  "workflow": {
+    "steps": [
+      {
+        "id": "S01",
+        "title": "背景原则",
+        "description": "章节步骤：背景原则",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S02",
+        "title": "边界（先判断要不要进这个 Skill）",
+        "description": "章节步骤：边界（先判断要不要进这个 Skill）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S03",
+        "title": "工作流总览",
+        "description": "章节步骤：工作流总览",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S04",
+        "title": "硬性质检协议（贯穿整个 Skill）",
+        "description": "章节步骤：硬性质检协议（贯穿整个 Skill）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S05",
+        "title": "**Plan Checkpoint（Phase 2 → Checkpoint 1）严禁开 SubAgent 做质检**。主 Agent 写完 plan.md",
+        "description": "编号步骤：**Plan Checkpoint（Phase 2 → Checkpoint 1）严禁开 SubAgent 做质检**。主 Agent 写完 plan.md",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S06",
+        "title": "First Spread / Final 必须用 SubAgent（这两个节点 SubAgent 价值 > 开销）；只有探测不到",
+        "description": "编号步骤：First Spread / Final 必须用 SubAgent（这两个节点 SubAgent 价值 > 开销）；只有探测不到",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S07",
+        "title": "Section Reviewer 用 SubAgent，但**返回值是消息**（pass / fail + 修复点）；fail 项主 Agent",
+        "description": "编号步骤：Section Reviewer 用 SubAgent，但**返回值是消息**（pass / fail + 修复点）；fail 项主 Agent",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S08",
+        "title": "拿到任何质检结论 —— **先按 fail 项把产出改完，再汇报\"做完了 + 自检结论 + 改了什么\"**。",
+        "description": "编号步骤：拿到任何质检结论 —— **先按 fail 项把产出改完，再汇报\"做完了 + 自检结论 + 改了什么\"**。",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S09",
+        "title": "**决策收集铁律 · 禁止静默替用户选择**：在每个 Checkpoint（1 / 2 / 3），所有需要用户确认的",
+        "description": "编号步骤：**决策收集铁律 · 禁止静默替用户选择**：在每个 Checkpoint（1 / 2 / 3），所有需要用户确认的",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S10",
+        "title": "各阶段文件读取指南（渐进加载，别一次全读）",
+        "description": "章节步骤：各阶段文件读取指南（渐进加载，别一次全读）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S11",
+        "title": "Phase 0 —— Intake",
+        "description": "章节步骤：Phase 0 —— Intake",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S12",
+        "title": "Phase 1 —— Source → Markdown",
+        "description": "章节步骤：Phase 1 —— Source → Markdown",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S13",
+        "title": "Phase 2 —— Editorial Planning",
+        "description": "章节步骤：Phase 2 —— Editorial Planning",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S14",
+        "title": "Phase 3 —— Plan Checkpoint（★硬节点 · Checkpoint 1，必须停）",
+        "description": "章节步骤：Phase 3 —— Plan Checkpoint（★硬节点 · Checkpoint 1，必须停）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S15",
+        "title": "Phase 4 —— First Spread（文章版\"第一章验收\"）",
+        "description": "章节步骤：Phase 4 —— First Spread（文章版\"第一章验收\"）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S16",
+        "title": "Checkpoint 2 · First Spread（★硬节点，必须停）",
+        "description": "章节步骤：Checkpoint 2 · First Spread（★硬节点，必须停）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S17",
+        "title": "**验收结论** —— 选项：`通过 · 进入完整生成` / `局部修改 · 我会另起一条说改哪里` /",
+        "description": "编号步骤：**验收结论** —— 选项：`通过 · 进入完整生成` / `局部修改 · 我会另起一条说改哪里` /",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S18",
+        "title": "**后续开发模式** —— 选项：`A · 单 Agent 顺序（默认 · 最稳 · 风格最统一）` /",
+        "description": "编号步骤：**后续开发模式** —— 选项：`A · 单 Agent 顺序（默认 · 最稳 · 风格最统一）` /",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S19",
+        "title": "Phase 5 —— Full Article Build",
+        "description": "章节步骤：Phase 5 —— Full Article Build",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S20",
+        "title": "Phase 6 —— Final Review（三视角终审）",
+        "description": "章节步骤：Phase 6 —— Final Review（三视角终审）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S21",
+        "title": "**Editorial Reviewer**：文章性、信息取舍、结构。",
+        "description": "编号步骤：**Editorial Reviewer**：文章性、信息取舍、结构。",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S22",
+        "title": "**Visual Reviewer**：主题、Raw、配图、移动端。",
+        "description": "编号步骤：**Visual Reviewer**：主题、Raw、配图、移动端。",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S23",
+        "title": "**Technical Reviewer**：构建、控制台、代码 / 公式、可访问性。",
+        "description": "编号步骤：**Technical Reviewer**：构建、控制台、代码 / 公式、可访问性。",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S24",
+        "title": "Phase 7 —— Repair（最小切片）",
+        "description": "章节步骤：Phase 7 —— Repair（最小切片）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S25",
+        "title": "Checkpoint 3 · Final（★交付确认）",
+        "description": "章节步骤：Checkpoint 3 · Final（★交付确认）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S26",
+        "title": "Phase 8 —— Delivery",
+        "description": "章节步骤：Phase 8 —— Delivery",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S27",
+        "title": "默认策略",
+        "description": "章节步骤：默认策略",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S28",
+        "title": "成功标准",
+        "description": "章节步骤：成功标准",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S29",
+        "title": "相关资源（按\"何时读\"标注）",
+        "description": "章节步骤：相关资源（按\"何时读\"标注）",
+        "input": [],
+        "output": []
+      }
+    ],
+    "branches": [],
+    "confirmation_points": [
+      "方案确认",
+      "高风险命令确认"
+    ],
+    "stop_conditions": [
+      "缺少 SKILL.md",
+      "关键校验失败"
+    ]
+  },
+  "tools": [
+    {
+      "name": "bash",
+      "kind": "shell",
+      "source": "bash\n# 默认开封面\nbash <path-to-beautiful-article>/scripts/scaffold.sh ./my-article --theme=<id>\n# Checkpoint 1 用户选了\"封面 · 关\"\nbash <path-to-beautiful-article>/scripts/scaffold.sh ./my-article --theme=<id> --no-cover\nbash <path-to-beautiful-article>/scripts/scaffold.sh --list-themes\n",
+      "risk_level": "low"
+    },
+    {
+      "name": "bash",
+      "kind": "shell",
+      "source": "bash\n  bash <path-to-beautiful-article>/scripts/html-to-pdf.sh\n  ",
+      "risk_level": "low"
+    },
+    {
+      "name": "html-to-pdf.sh",
+      "kind": "script",
+      "source": "scripts/html-to-pdf.sh",
+      "risk_level": "medium"
+    },
+    {
+      "name": "pdf-print-overrides.css",
+      "kind": "script",
+      "source": "scripts/pdf-print-overrides.css",
+      "risk_level": "medium"
+    },
+    {
+      "name": "scaffold.sh",
+      "kind": "script",
+      "source": "scripts/scaffold.sh",
+      "risk_level": "medium"
+    },
+    {
+      "name": "source-to-markdown-markitdown.py",
+      "kind": "script",
+      "source": "scripts/source-to-markdown-markitdown.py",
+      "risk_level": "medium"
+    },
+    {
+      "name": "source-to-markdown.py",
+      "kind": "script",
+      "source": "scripts/source-to-markdown.py",
+      "risk_level": "medium"
+    }
+  ],
+  "files": {
+    "entry": "SKILL.md",
+    "references": [
+      "README.md",
+      "README.zh-CN.md",
+      "assets/scaffold-template/.npmrc",
+      "assets/scaffold-template/article/Article.tsx",
+      "assets/scaffold-template/article/Cover.tsx",
+      "assets/scaffold-template/article/main.tsx",
+      "assets/scaffold-template/article/sections/01-opening.tsx",
+      "assets/scaffold-template/index.html",
+      "assets/scaffold-template/package.json",
+      "assets/scaffold-template/tsconfig.json",
+      "assets/scaffold-template/tsconfig.node.json",
+      "assets/scaffold-template/vite.config.ts",
+      "manifest.json",
+      "references/article-types.md",
+      "references/article-types/briefing.md",
+      "references/article-types/dialogue.md",
+      "references/article-types/essay.md",
+      "references/article-types/explainer.md",
+      "references/article-types/full-report.md",
+      "references/article-types/interactive-explainer.md",
+      "references/article-types/longform.md",
+      "references/article-types/review.md",
+      "references/article-types/tutorial.md",
+      "references/article-types/visual-essay.md",
+      "references/asset-policy.md",
+      "references/component-policy.md",
+      "references/cover.md",
+      "references/harness.md",
+      "references/html-output.md",
+      "references/information-density.md",
+      "references/layout.md",
+      "references/pdf-output.md",
+      "references/plan-template.md",
+      "references/raw-policy.md",
+      "references/repair-policy.md",
+      "references/review-checklist.md",
+      "references/scaffold.md",
+      "references/section-build.md",
+      "references/source-to-markdown.md",
+      "references/theme-selection.md",
+      "theme-profiles/andy.md",
+      "theme-profiles/bayer.md",
+      "theme-profiles/bodoni.md",
+      "theme-profiles/freddie.md",
+      "theme-profiles/fuller.md",
+      "theme-profiles/index.json",
+      "theme-profiles/knuth.md",
+      "theme-profiles/press.md",
+      "theme-profiles/shannon.md",
+      "theme-profiles/sottsass.md",
+      "theme-profiles/tufte.md",
+      "theme-profiles/vignelli.md"
+    ],
+    "scripts": [
+      "scripts/html-to-pdf.sh",
+      "scripts/pdf-print-overrides.css",
+      "scripts/scaffold.sh",
+      "scripts/source-to-markdown-markitdown.py",
+      "scripts/source-to-markdown.py"
+    ],
+    "templates": []
+  },
+  "prompts": {
+    "role_definition": "逆向分析与改造助手",
+    "output_constraints": [
+      "中文输出",
+      "先方案后执行",
+      "包含风险说明"
+    ],
+    "critical_instructions": [
+      "优先局部修改",
+      "修改前询问确认",
+      "禁止危险命令直出"
+    ]
+  },
+  "risks": [
+    {
+      "id": "R-01",
+      "level": "medium",
+      "summary": "检测到敏感字段关键词",
+      "evidence": "命中规则: \\b(token|secret|api[_-]?key|password)\\b",
+      "mitigation": "执行前增加人工确认，并限制危险参数。"
+    }
+  ],
+  "customization_points": [
+    {
+      "id": "CP-01",
+      "type": "trigger",
+      "location": "SKILL.md frontmatter.description",
+      "change_goal": "按业务改触发语义和适用场景",
+      "risk_note": "描述过泛可能误触发，过窄可能不触发。"
+    },
+    {
+      "id": "CP-02",
+      "type": "workflow",
+      "location": "SKILL.md markdown body",
+      "change_goal": "调整步骤顺序、确认点和失败处理",
+      "risk_note": "流程改动可能破坏原有成功路径。"
+    },
+    {
+      "id": "CP-03",
+      "type": "template",
+      "location": "templates/* 或正文示例块",
+      "change_goal": "替换输出格式为业务需要的模板",
+      "risk_note": "模板字段不一致会导致下游解析失败。"
+    }
+  ]
+}

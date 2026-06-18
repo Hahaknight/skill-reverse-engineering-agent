@@ -1,0 +1,96 @@
+{
+  "ir_version": "1.0.0",
+  "source": {
+    "path": "C:\\Users\\wuw4\\营养家打卡小程序原型\\skill-reverse-engineer\\samples\\local\\template-skill",
+    "platform": "generic",
+    "detected_by": "scripts/detect_skill.py",
+    "detected_confidence": 1.0
+  },
+  "metadata": {
+    "name": "template-skill",
+    "description": "Replace with description of the skill and when Claude should use it.",
+    "version": "0.0.0",
+    "author": "",
+    "trigger_terms": [],
+    "invocation_mode": "mixed"
+  },
+  "capabilities": {
+    "can_do": [
+      "逆向理解 skill 结构",
+      "输出可改点和风险",
+      "生成改造方案和测试方案"
+    ],
+    "cannot_do": [
+      "在未确认情况下自动改动高风险文件",
+      "保证所有第三方平台完全兼容"
+    ],
+    "requires_user_confirmation": [
+      "执行自动修改前",
+      "命中高风险操作时"
+    ]
+  },
+  "workflow": {
+    "steps": [
+      {
+        "id": "S01",
+        "title": "主流程",
+        "description": "未识别到明确步骤，按主流程处理",
+        "input": [],
+        "output": []
+      }
+    ],
+    "branches": [],
+    "confirmation_points": [
+      "方案确认",
+      "高风险命令确认"
+    ],
+    "stop_conditions": [
+      "缺少 SKILL.md",
+      "关键校验失败"
+    ]
+  },
+  "tools": [],
+  "files": {
+    "entry": "SKILL.md",
+    "references": [],
+    "scripts": [],
+    "templates": []
+  },
+  "prompts": {
+    "role_definition": "逆向分析与改造助手",
+    "output_constraints": [
+      "中文输出",
+      "先方案后执行",
+      "包含风险说明"
+    ],
+    "critical_instructions": [
+      "优先局部修改",
+      "修改前询问确认",
+      "禁止危险命令直出"
+    ]
+  },
+  "risks": [],
+  "customization_points": [
+    {
+      "id": "CP-01",
+      "type": "trigger",
+      "location": "SKILL.md frontmatter.description",
+      "change_goal": "按业务改触发语义和适用场景",
+      "risk_note": "描述过泛可能误触发，过窄可能不触发。"
+    },
+    {
+      "id": "CP-02",
+      "type": "workflow",
+      "location": "SKILL.md markdown body",
+      "change_goal": "调整步骤顺序、确认点和失败处理",
+      "risk_note": "流程改动可能破坏原有成功路径。"
+    },
+    {
+      "id": "CP-03",
+      "type": "template",
+      "location": "templates/* 或正文示例块",
+      "change_goal": "替换输出格式为业务需要的模板",
+      "risk_note": "模板字段不一致会导致下游解析失败。"
+    }
+  ]
+}

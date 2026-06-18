@@ -1,0 +1,401 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.skill-reverse-engineer/schemas/skill-ir.schema.json",
+  "title": "SkillIntermediateRepresentation",
+  "description": "Unified intermediate representation for cross-platform skill analysis and refactoring.",
+  "type": "object",
+  "required": [
+    "ir_version",
+    "source",
+    "metadata",
+    "capabilities",
+    "workflow",
+    "tools",
+    "files",
+    "prompts",
+    "risks",
+    "customization_points"
+  ],
+  "properties": {
+    "ir_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "path",
+        "platform",
+        "detected_by",
+        "detected_confidence"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "platform": {
+          "type": "string",
+          "enum": [
+            "cursor",
+            "openclaw",
+            "claude-code",
+            "codex",
+            "hermes",
+            "generic"
+          ]
+        },
+        "detected_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detected_confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "name",
+        "description"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "trigger_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "invocation_mode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "manual",
+            "mixed"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "capabilities": {
+      "type": "object",
+      "required": [
+        "can_do",
+        "cannot_do",
+        "requires_user_confirmation"
+      ],
+      "properties": {
+        "can_do": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cannot_do": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "requires_user_confirmation": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "workflow": {
+      "type": "object",
+      "required": [
+        "steps",
+        "branches",
+        "confirmation_points",
+        "stop_conditions"
+      ],
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workflowStep"
+          }
+        },
+        "branches": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workflowBranch"
+          }
+        },
+        "confirmation_points": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stop_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/toolDefinition"
+      }
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "entry",
+        "references",
+        "scripts",
+        "templates"
+      ],
+      "properties": {
+        "entry": {
+          "type": "string"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scripts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "templates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "prompts": {
+      "type": "object",
+      "required": [
+        "role_definition",
+        "output_constraints",
+        "critical_instructions"
+      ],
+      "properties": {
+        "role_definition": {
+          "type": "string"
+        },
+        "output_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "critical_instructions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/riskItem"
+      }
+    },
+    "customization_points": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/customizationPoint"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "workflowStep": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "input": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "output": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "workflowBranch": {
+      "type": "object",
+      "required": [
+        "condition",
+        "on_true",
+        "on_false"
+      ],
+      "properties": {
+        "condition": {
+          "type": "string"
+        },
+        "on_true": {
+          "type": "string"
+        },
+        "on_false": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "toolDefinition": {
+      "type": "object",
+      "required": [
+        "name",
+        "kind"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "shell",
+            "script",
+            "api",
+            "mcp",
+            "other"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "risk_level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "riskItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "level",
+        "summary",
+        "mitigation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "summary": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "mitigation": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "customizationPoint": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "location",
+        "change_goal",
+        "risk_note"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "trigger",
+            "workflow",
+            "template",
+            "tooling",
+            "policy",
+            "style",
+            "other"
+          ]
+        },
+        "location": {
+          "type": "string"
+        },
+        "change_goal": {
+          "type": "string"
+        },
+        "risk_note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "ir_version": "1.0.0",
+  "source": {
+    "path": "C:\\Users\\wuw4\\营养家打卡小程序原型\\skill-reverse-engineer\\samples\\local\\garden-skills\\skills\\web-design-engineer",
+    "platform": "generic",
+    "detected_by": "scripts/detect_skill.py",
+    "detected_confidence": 1.0
+  },
+  "metadata": {
+    "name": "web-design-engineer",
+    "description": "Build polished visual web artifacts with HTML/CSS/JavaScript/React: pages, dashboards, prototypes, slide decks, animations, UI mockups, and data visualizations. Use when the user wants a browser-rendered, interactive, or presentational front-end deliverable. Not for back-end, CLI, or non-visual coding tasks.",
+    "version": "0.0.0",
+    "author": "",
+    "trigger_terms": [
+      "use when"
+    ],
+    "invocation_mode": "mixed"
+  },
+  "capabilities": {
+    "can_do": [
+      "逆向理解 skill 结构",
+      "输出可改点和风险",
+      "生成改造方案和测试方案"
+    ],
+    "cannot_do": [
+      "在未确认情况下自动改动高风险文件",
+      "保证所有第三方平台完全兼容"
+    ],
+    "requires_user_confirmation": [
+      "执行自动修改前",
+      "命中高风险操作时"
+    ]
+  },
+  "workflow": {
+    "steps": [
+      {
+        "id": "S01",
+        "title": "Scope",
+        "description": "章节步骤：Scope",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S02",
+        "title": "Workflow",
+        "description": "章节步骤：Workflow",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S03",
+        "title": "Step 0: Verify Facts Before Anything Else",
+        "description": "章节步骤：Step 0: Verify Facts Before Anything Else",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S04",
+        "title": "Step 1: Understand the Requirements (decide whether to ask based on context)",
+        "description": "章节步骤：Step 1: Understand the Requirements (decide whether to ask based on context)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S05",
+        "title": "Step 2: Gather Design Context (by priority)",
+        "description": "章节步骤：Step 2: Gather Design Context (by priority)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S06",
+        "title": "**Resources the user proactively provides** (screenshots / Figma / codebase / UI",
+        "description": "编号步骤：**Resources the user proactively provides** (screenshots / Figma / codebase / UI Kit / design system) → read them thoroughly and extract tokens",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S07",
+        "title": "**Existing pages of the user's product** → proactively ask whether you can revie",
+        "description": "编号步骤：**Existing pages of the user's product** → proactively ask whether you can review them",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S08",
+        "title": "**Industry best practices** → ask which brands or products to use as reference",
+        "description": "编号步骤：**Industry best practices** → ask which brands or products to use as reference",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S09",
+        "title": "**User names an anchor** (\"make it Linear-style\" / \"Aesop feeling\" / \"MUJI quiet",
+        "description": "编号步骤：**User names an anchor** (\"make it Linear-style\" / \"Aesop feeling\" / \"MUJI quietness\") → read the single recipe file at `references/style-recipes/<anchor>.md` (e.g., `references/style-recipes/linear.md`). For the catalog overview and the 3 indexes (by school / by best-for / by mode), read `references/style-recipes/INDEX.md` first.",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S10",
+        "title": "**Starting from scratch** → explicitly tell the user that \"no reference will aff",
+        "description": "编号步骤：**Starting from scratch** → explicitly tell the user that \"no reference will affect the final quality,\" and either establish a temporary system based on industry best practices, switch to Design Direction Advisor mode, or pick a recipe from `references/style-recipes/` (browse via `INDEX.md`) and confirm with the user",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S11",
+        "title": "When the Task Involves a Specific Brand — Asset Protocol",
+        "description": "章节步骤：When the Task Involves a Specific Brand — Asset Protocol",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S12",
+        "title": "When Adding to an Existing UI",
+        "description": "章节步骤：When Adding to an Existing UI",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S13",
+        "title": "Step 3a: Position Four Questions Before Picking a System",
+        "description": "章节步骤：Step 3a: Position Four Questions Before Picking a System",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S14",
+        "title": "Step 3: Declare the Design System Before Writing Code",
+        "description": "章节步骤：Step 3: Declare the Design System Before Writing Code",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S15",
+        "title": "Step 4: Show a v0 Draft Early",
+        "description": "章节步骤：Step 4: Show a v0 Draft Early",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S16",
+        "title": "Step 5: Full Build",
+        "description": "章节步骤：Step 5: Full Build",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S17",
+        "title": "Step 6: Verification",
+        "description": "章节步骤：Step 6: Verification",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S18",
+        "title": "Step 7: Critique on Request (or as Self-Check Before Delivery)",
+        "description": "章节步骤：Step 7: Critique on Request (or as Self-Check Before Delivery)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S19",
+        "title": "Design Critique",
+        "description": "章节步骤：Design Critique",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S20",
+        "title": "Keep",
+        "description": "章节步骤：Keep",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S21",
+        "title": "Fix (sorted by severity)",
+        "description": "章节步骤：Fix (sorted by severity)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S22",
+        "title": "**[Issue name]** — ⚠️ Critical / ⚡ Important / 💡 Polish",
+        "description": "编号步骤：**[Issue name]** — ⚠️ Critical / ⚡ Important / 💡 Polish",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S23",
+        "title": "Quick Wins (top 3 if you only have 5 minutes)",
+        "description": "章节步骤：Quick Wins (top 3 if you only have 5 minutes)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S24",
+        "title": "Fallback: Design Direction Advisor",
+        "description": "章节步骤：Fallback: Design Direction Advisor",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S25",
+        "title": "Mechanism: 3 differentiated directions, not 10 questions",
+        "description": "章节步骤：Mechanism: 3 differentiated directions, not 10 questions",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S26",
+        "title": "School library — pick 3 from different rows",
+        "description": "章节步骤：School library — pick 3 from different rows",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S27",
+        "title": "After the user picks",
+        "description": "章节步骤：After the user picks",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S28",
+        "title": "Technical Specifications",
+        "description": "章节步骤：Technical Specifications",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S29",
+        "title": "React + Babel (Inline JSX)",
+        "description": "章节步骤：React + Babel (Inline JSX)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S30",
+        "title": "Three Non-negotiable Hard Rules",
+        "description": "章节步骤：Three Non-negotiable Hard Rules",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S31",
+        "title": "CSS Best Practices",
+        "description": "章节步骤：CSS Best Practices",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S32",
+        "title": "File Management",
+        "description": "章节步骤：File Management",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S33",
+        "title": "Design Principles",
+        "description": "章节步骤：Design Principles",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S34",
+        "title": "Avoid AI-Style Clichés (the WHY matters)",
+        "description": "章节步骤：Avoid AI-Style Clichés (the WHY matters)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S35",
+        "title": "The user wants their brand to be recognized",
+        "description": "编号步骤：The user wants their brand to be recognized",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S36",
+        "title": "AI defaults = average of training data = all brands averaged together = **no bra",
+        "description": "编号步骤：AI defaults = average of training data = all brands averaged together = **no brand recognized**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S37",
+        "title": "So AI-default output dilutes the user's identity into \"yet another AI-generated ",
+        "description": "编号步骤：So AI-default output dilutes the user's identity into \"yet another AI-generated page\"",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S38",
+        "title": "Emoji Rules",
+        "description": "章节步骤：Emoji Rules",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S39",
+        "title": "Placeholder Philosophy",
+        "description": "章节步骤：Placeholder Philosophy",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S40",
+        "title": "Aim to Stun",
+        "description": "章节步骤：Aim to Stun",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S41",
+        "title": "Appropriate Scale",
+        "description": "章节步骤：Appropriate Scale",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S42",
+        "title": "Content Principles",
+        "description": "章节步骤：Content Principles",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S43",
+        "title": "Output Type Guidelines",
+        "description": "章节步骤：Output Type Guidelines",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S44",
+        "title": "Interactive Prototypes",
+        "description": "章节步骤：Interactive Prototypes",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S45",
+        "title": "HTML Slide Decks / Presentations",
+        "description": "章节步骤：HTML Slide Decks / Presentations",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S46",
+        "title": "Data Visualization Dashboards",
+        "description": "章节步骤：Data Visualization Dashboards",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S47",
+        "title": "Animation / Video Demos",
+        "description": "章节步骤：Animation / Video Demos",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S48",
+        "title": "**CSS transitions / animations** — sufficient for 80% of micro-interactions (but",
+        "description": "编号步骤：**CSS transitions / animations** — sufficient for 80% of micro-interactions (button press, card hover, fade-in entry, state toggle)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S49",
+        "title": "**Simple React state + setTimeout / requestAnimationFrame** — simple frame-by-fr",
+        "description": "编号步骤：**Simple React state + setTimeout / requestAnimationFrame** — simple frame-by-frame or event-driven animations",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S50",
+        "title": "**Custom `useTime` + `Easing` + `interpolate`** (full implementation in referenc",
+        "description": "编号步骤：**Custom `useTime` + `Easing` + `interpolate`** (full implementation in references) — timeline-driven video/demo scenes: scrubber, play/pause, multi-segment choreography",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S51",
+        "title": "**Fallback: Popmotion** (`https://unpkg.com/popmotion@11.0.5/dist/popmotion.min.",
+        "description": "编号步骤：**Fallback: Popmotion** (`https://unpkg.com/popmotion@11.0.5/dist/popmotion.min.js`) — only if the above three layers genuinely can't cover the use case",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S52",
+        "title": "Static Visual Comparison vs. Full Flow",
+        "description": "章节步骤：Static Visual Comparison vs. Full Flow",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S53",
+        "title": "Variant Exploration Philosophy",
+        "description": "章节步骤：Variant Exploration Philosophy",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S54",
+        "title": "**Layout**: content organization (split pane / card grid / list / timeline)",
+        "description": "编号步骤：**Layout**: content organization (split pane / card grid / list / timeline)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S55",
+        "title": "**Visual**: color palette, typography, texture, layering",
+        "description": "编号步骤：**Visual**: color palette, typography, texture, layering",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S56",
+        "title": "**Interaction**: motion, feedback, navigation patterns",
+        "description": "编号步骤：**Interaction**: motion, feedback, navigation patterns",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S57",
+        "title": "**Creative**: convention-breaking metaphors, novel UX, strong visual concepts",
+        "description": "编号步骤：**Creative**: convention-breaking metaphors, novel UX, strong visual concepts",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S58",
+        "title": "Tweaks Panel (Live Parameter Adjustment)",
+        "description": "章节步骤：Tweaks Panel (Live Parameter Adjustment)",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S59",
+        "title": "Common CDN Resources",
+        "description": "章节步骤：Common CDN Resources",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S60",
+        "title": "Pre-delivery Checklist",
+        "description": "章节步骤：Pre-delivery Checklist",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S61",
+        "title": "Collaborating with the User",
+        "description": "章节步骤：Collaborating with the User",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S62",
+        "title": "References Routing",
+        "description": "章节步骤：References Routing",
+        "input": [],
+        "output": []
+      }
+    ],
+    "branches": [],
+    "confirmation_points": [
+      "方案确认",
+      "高风险命令确认"
+    ],
+    "stop_conditions": [
+      "缺少 SKILL.md",
+      "关键校验失败"
+    ]
+  },
+  "tools": [
+    {
+      "name": ")",
+      "kind": "shell",
+      "source": ") + your list of design assumptions\n- **Does not include**: content details, complete component library, all states, motion\n\nA v0 with assumptions and placeholders is more valuable than a \"perfect v1\" that took 3x the time — if the direction is wrong, the latter has to be scrapped entirely.\n\n🛑 **Checkpoint 2**: Push v0 to the user before continuing. The whole point of v0 is course-correction; building further before they've seen it defeats the purpose.\n\n### Step 5: Full Build\n\nAfter v0 is approved, write full components, add states, and implement motion. Follow the technical specifications and design principles below.\n\n🛑 **Checkpoint 3**: When you hit a non-trivial decision point during the build (interaction approach choice, content variant, fundamental layout shift), pause and confirm again — don't silently push through.\n\n### Step 6: Verification\n\nWalk through the \"Pre-delivery Checklist\" item by item.\n\n### Step 7: Critique on Request (or as Self-Check Before Delivery)\n\nWhen the user asks \"review this\", \"is it good?\", \"score this\", \"好不好看\", or you want to do a self-check before declaring done, run a **5-dimension critique**:\n\n| Dimension | What to evaluate |\n|---|---|\n| **Philosophy alignment** | Does every detail trace back to the chosen design direction? Or has it drifted into a generic mishmash? |\n| **Visual hierarchy** | Does the eye flow where intended? Squint test passes? Title/body ratio ≥ 2.5×? |\n| **Craft quality** | Pixel-level alignment, consistent spacing system (e.g., 8pt grid), controlled color count (≤ 4), font families ≤ 2 |\n| **Functionality** | Does each element earn its place? \"If I delete this, does the design get worse?\" If no → delete |\n| **Originality** | Avoids clichés while staying coherent? Any \"unexpected but right\" decisions, or pure template? |\n\nScore each 0–10. Output format:\n\n",
+      "risk_level": "medium"
+    },
+    {
+      "name": ",",
+      "kind": "shell",
+      "source": ", and other advanced CSS to create memorable moments\n\nCSS, HTML, JS, and SVG are far more capable than most people realize — **use them to astonish the user**.\n\n### Appropriate Scale\n\n| Context | Minimum Size |\n|---|---|\n| 1920×1080 presentations | Text ≥ 24px (ideally larger) |\n| Mobile mockups | Touch targets ≥ 44px |\n| Print documents | ≥ 12pt |\n| Web body text | Start at 16–18px |\n\n### Content Principles\n\n- **No filler content** — every element must earn its place\n- **Don't add sections/pages unilaterally** — if more content seems needed, ask the user first; they know their audience better\n- **Placeholders > fabricated data** — fake data damages credibility more than admitting a gap\n- **Less is more** — \"1,000 no's for every yes\"; whitespace is design\n- If the page looks empty → it's a layout problem, not a content problem. Solve it with composition, whitespace, and type-scale rhythm, not by stuffing content in\n\n---\n\n## Output Type Guidelines\n\n### Interactive Prototypes\n\n- **No title screen / cover page** — prototypes should center in the viewport or fill it (with sensible margins), letting the user see the product immediately\n- Use device frames (iPhone / Android / browser window) to enhance realism (see references file)\n- Implement key interaction paths so the user can click through them\n- At least 3 variants, toggled via the Tweaks panel\n- Complete state coverage: default / hover / active / focus / disabled / loading / empty / error\n\n### HTML Slide Decks / Presentations\n\n- Fixed canvas at 1920×1080 (16:9), auto-fitted to any viewport via JS ",
+      "risk_level": "low"
+    },
+    {
+      "name": ")",
+      "kind": "shell",
+      "source": ") — only if the above three layers genuinely can't cover the use case\n\n> Avoid Framer Motion / GSAP / Lottie unless explicitly requested — bundle overhead, version conflicts, and React 18 inline Babel breakage. Always provide play/pause + scrubber, reuse a single easing-function library across the project, and skip \"title screen\" intros — go straight to content.\n\n### Static Visual Comparison vs. Full Flow\n\n- **Pure visual comparison** (button colors, typography, card styles) → use a design canvas to display options side by side\n- **Interactions, flows, multi-option scenarios** → build a full clickable prototype + expose options as Tweaks\n\n---\n\n## Variant Exploration Philosophy\n\nProviding multiple variants is about **exhausting possibilities so the user can mix and match**, not about delivering the perfect option.\n\nExplore \"atomic variants\" across at least these dimensions — mixing conservative, safe options with bold, novel ones:\n\n1. **Layout**: content organization (split pane / card grid / list / timeline)\n2. **Visual**: color palette, typography, texture, layering\n3. **Interaction**: motion, feedback, navigation patterns\n4. **Creative**: convention-breaking metaphors, novel UX, strong visual concepts\n\nStrategy: **Start the first few variants safely within the design system; then progressively push boundaries.** Show the user the full spectrum from \"safe and functional\" to \"ambitious and daring\" — they'll pick the elements that resonate most.\n\n---\n\n## Tweaks Panel (Live Parameter Adjustment)\n\nLet users adjust design parameters in real time: theme color, font size, dark mode, spacing, component variants, content density, animation toggles, etc.\n\nDesign guidelines:\n- A floating panel in the bottom-right corner (see the reference implementation)\n- Title consistently labeled **\"Tweaks\"**\n- **Completely hidden** when closed, ensuring the design looks final during presentations\n- In multi-variant scenarios, expose variants as dropdowns/toggles within Tweaks instead of creating multiple files\n- Even if the user doesn't ask for tweaks, add 1–2 creative ones by default (to expose the user to interesting possibilities)\n\n---\n\n## Common CDN Resources\n\n**Default to hand-written CSS or resources from the brand/design system.** Only load a CDN when the scenario clearly calls for it — never include everything by default.\n\n| When clearly needed | Library |\n|---|---|\n| Charts (line / bar / pie) | Chart.js (",
+      "risk_level": "low"
+    }
+  ],
+  "files": {
+    "entry": "SKILL.md",
+    "references": [
+      "README.md",
+      "README.zh-CN.md",
+      "manifest.json",
+      "references/advanced-patterns.md",
+      "references/critique-guide.md",
+      "references/design-directions.md",
+      "references/style-recipes/INDEX.md",
+      "references/style-recipes/active-theory.md",
+      "references/style-recipes/aesop.md",
+      "references/style-recipes/apple-hig.md",
+      "references/style-recipes/are-na.md",
+      "references/style-recipes/balenciaga-post-2017.md",
+      "references/style-recipes/bloomberg-businessweek-turley.md",
+      "references/style-recipes/bloomberg-terminal.md",
+      "references/style-recipes/dieter-rams-braun.md",
+      "references/style-recipes/field-io.md",
+      "references/style-recipes/headspace-meditation.md",
+      "references/style-recipes/linear.md",
+      "references/style-recipes/mailchimp-freddie.md",
+      "references/style-recipes/mid-century-modern.md",
+      "references/style-recipes/monocle-magazine.md",
+      "references/style-recipes/muji-kenya-hara.md",
+      "references/style-recipes/notion-pre-ai.md",
+      "references/style-recipes/nyt-the-daily.md",
+      "references/style-recipes/pentagram.md",
+      "references/style-recipes/raycast.md",
+      "references/style-recipes/resn-storytelling.md",
+      "references/style-recipes/stripe-press.md",
+      "references/style-recipes/tufte-dataink.md",
+      "references/style-recipes/vercel-mesh.md",
+      "references/style-recipes/vignelli-swiss-helvetica.md",
+      "references/style-recipes/y2k-retrofuturism.md"
+    ],
+    "scripts": [],
+    "templates": []
+  },
+  "prompts": {
+    "role_definition": "逆向分析与改造助手",
+    "output_constraints": [
+      "中文输出",
+      "先方案后执行",
+      "包含风险说明"
+    ],
+    "critical_instructions": [
+      "优先局部修改",
+      "修改前询问确认",
+      "禁止危险命令直出"
+    ]
+  },
+  "risks": [],
+  "customization_points": [
+    {
+      "id": "CP-01",
+      "type": "trigger",
+      "location": "SKILL.md frontmatter.description",
+      "change_goal": "按业务改触发语义和适用场景",
+      "risk_note": "描述过泛可能误触发，过窄可能不触发。"
+    },
+    {
+      "id": "CP-02",
+      "type": "workflow",
+      "location": "SKILL.md markdown body",
+      "change_goal": "调整步骤顺序、确认点和失败处理",
+      "risk_note": "流程改动可能破坏原有成功路径。"
+    },
+    {
+      "id": "CP-03",
+      "type": "template",
+      "location": "templates/* 或正文示例块",
+      "change_goal": "替换输出格式为业务需要的模板",
+      "risk_note": "模板字段不一致会导致下游解析失败。"
+    }
+  ]
+}

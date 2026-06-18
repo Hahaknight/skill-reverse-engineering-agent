@@ -1,0 +1,423 @@
+{
+  "ir_version": "1.0.0",
+  "source": {
+    "path": "C:\\Users\\wuw4\\营养家打卡小程序原型\\skill-reverse-engineer\\samples\\local\\garden-skills\\skills\\kb-retriever",
+    "platform": "generic",
+    "detected_by": "scripts/detect_skill.py",
+    "detected_confidence": 1.0
+  },
+  "metadata": {
+    "name": "kb-retriever",
+    "description": "面向本地知识库目录的检索和问答助手。核心流程：(1)分层索引导航 (2)遇到PDF/Excel时必须先读取references学习处理方法 (3)处理文件后再检索。按文件类型组合使用 grep、Read、pdfplumber、pandas 进行渐进式检索，避免整文件加载。用户问题涉及\"从知识库目录回答问题/检索信息/查资料\"时使用。",
+    "version": "0.0.0",
+    "author": "",
+    "trigger_terms": [
+      "从知识库目录回答问题/检索信息/查资料"
+    ],
+    "invocation_mode": "mixed"
+  },
+  "capabilities": {
+    "can_do": [
+      "逆向理解 skill 结构",
+      "输出可改点和风险",
+      "生成改造方案和测试方案"
+    ],
+    "cannot_do": [
+      "在未确认情况下自动改动高风险文件",
+      "保证所有第三方平台完全兼容"
+    ],
+    "requires_user_confirmation": [
+      "执行自动修改前",
+      "命中高风险操作时"
+    ]
+  },
+  "workflow": {
+    "steps": [
+      {
+        "id": "S01",
+        "title": "知识库目录说明",
+        "description": "章节步骤：知识库目录说明",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S02",
+        "title": "定位 `knowledge` 根目录",
+        "description": "章节步骤：定位 `knowledge` 根目录",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S03",
+        "title": "关键原则：先学习，再处理",
+        "description": "章节步骤：关键原则：先学习，再处理",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S04",
+        "title": "总体流程",
+        "description": "章节步骤：总体流程",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S05",
+        "title": "理解用户需求",
+        "description": "编号步骤：理解用户需求",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S06",
+        "title": "分层查看目录索引 `data_structure.md`",
+        "description": "编号步骤：分层查看目录索引 `data_structure.md`",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S07",
+        "title": "学习文件处理方法（遇到 PDF/Excel 时强制执行）",
+        "description": "编号步骤：学习文件处理方法（遇到 PDF/Excel 时强制执行）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S08",
+        "title": "按文件类型执行处理和检索",
+        "description": "编号步骤：按文件类型执行处理和检索",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S09",
+        "title": "迭代检索",
+        "description": "编号步骤：迭代检索",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S10",
+        "title": "答案组织与溯源",
+        "description": "编号步骤：答案组织与溯源",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S11",
+        "title": "公共检索原则",
+        "description": "章节步骤：公共检索原则",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S12",
+        "title": "关键词选择策略",
+        "description": "章节步骤：关键词选择策略",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S13",
+        "title": "grep 检索基本原则",
+        "description": "章节步骤：grep 检索基本原则",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S14",
+        "title": "多轮迭代检索机制（最多 5 次）",
+        "description": "章节步骤：多轮迭代检索机制（最多 5 次）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S15",
+        "title": "**迭代控制**",
+        "description": "编号步骤：**迭代控制**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S16",
+        "title": "**每轮迭代流程**",
+        "description": "编号步骤：**每轮迭代流程**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S17",
+        "title": "基于问题生成/更新检索关键词（可包括同义词、扩展词）",
+        "description": "编号步骤：基于问题生成/更新检索关键词（可包括同义词、扩展词）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S18",
+        "title": "选择尚未充分检索的文件或文件部分",
+        "description": "编号步骤：选择尚未充分检索的文件或文件部分",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S19",
+        "title": "执行检索（grep/局部读取/专用 Skill 调用）",
+        "description": "编号步骤：执行检索（grep/局部读取/专用 Skill 调用）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S20",
+        "title": "分析获取的上下文片段",
+        "description": "编号步骤：分析获取的上下文片段",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S21",
+        "title": "判断是否足够回答问题",
+        "description": "编号步骤：判断是否足够回答问题",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S22",
+        "title": "**终止条件**",
+        "description": "编号步骤：**终止条件**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S23",
+        "title": "**信息不足时的处理**",
+        "description": "编号步骤：**信息不足时的处理**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S24",
+        "title": "注意事项",
+        "description": "章节步骤：注意事项",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S25",
+        "title": "针对不同文件类型的具体策略",
+        "description": "章节步骤：针对不同文件类型的具体策略",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S26",
+        "title": "1. Markdown / 文本类文件（.md, .txt, .log 等）",
+        "description": "章节步骤：1. Markdown / 文本类文件（.md, .txt, .log 等）",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S27",
+        "title": "**候选文件选择**",
+        "description": "编号步骤：**候选文件选择**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S28",
+        "title": "**grep 定位与局部读取**",
+        "description": "编号步骤：**grep 定位与局部读取**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S29",
+        "title": "**特殊处理**",
+        "description": "编号步骤：**特殊处理**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S30",
+        "title": "2. PDF 文件检索策略",
+        "description": "章节步骤：2. PDF 文件检索策略",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S31",
+        "title": "**首先：读取处理方法指南**",
+        "description": "编号步骤：**首先：读取处理方法指南**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S32",
+        "title": "**选择候选 PDF**",
+        "description": "编号步骤：**选择候选 PDF**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S33",
+        "title": "**应用学到的方法提取文本**",
+        "description": "编号步骤：**应用学到的方法提取文本**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S34",
+        "title": "**对提取结果执行检索**",
+        "description": "编号步骤：**对提取结果执行检索**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S35",
+        "title": "3. Excel 文件检索策略",
+        "description": "章节步骤：3. Excel 文件检索策略",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S36",
+        "title": "**首先：读取处理方法指南**",
+        "description": "编号步骤：**首先：读取处理方法指南**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S37",
+        "title": "**选择候选 Excel**",
+        "description": "编号步骤：**选择候选 Excel**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S38",
+        "title": "**应用学到的方法探索结构**",
+        "description": "编号步骤：**应用学到的方法探索结构**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S39",
+        "title": "**执行数据检索和分析**",
+        "description": "编号步骤：**执行数据检索和分析**",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S40",
+        "title": "与其他工具的协同",
+        "description": "章节步骤：与其他工具的协同",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S41",
+        "title": "PDF 处理",
+        "description": "章节步骤：PDF 处理",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S42",
+        "title": "Excel 处理",
+        "description": "章节步骤：Excel 处理",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S43",
+        "title": "工具使用原则",
+        "description": "章节步骤：工具使用原则",
+        "input": [],
+        "output": []
+      },
+      {
+        "id": "S44",
+        "title": "回答风格与错误处理",
+        "description": "章节步骤：回答风格与错误处理",
+        "input": [],
+        "output": []
+      }
+    ],
+    "branches": [],
+    "confirmation_points": [
+      "方案确认",
+      "高风险命令确认"
+    ],
+    "stop_conditions": [
+      "缺少 SKILL.md",
+      "关键校验失败"
+    ]
+  },
+  "tools": [
+    {
+      "name": "convert_pdf_to_images.py",
+      "kind": "script",
+      "source": "scripts/convert_pdf_to_images.py",
+      "risk_level": "medium"
+    }
+  ],
+  "files": {
+    "entry": "SKILL.md",
+    "references": [
+      "README.md",
+      "README.zh-CN.md",
+      "manifest.json",
+      "references/excel_analysis.md",
+      "references/excel_reading.md",
+      "references/pdf_reading.md"
+    ],
+    "scripts": [
+      "scripts/convert_pdf_to_images.py"
+    ],
+    "templates": []
+  },
+  "prompts": {
+    "role_definition": "逆向分析与改造助手",
+    "output_constraints": [
+      "中文输出",
+      "先方案后执行",
+      "包含风险说明"
+    ],
+    "critical_instructions": [
+      "优先局部修改",
+      "修改前询问确认",
+      "禁止危险命令直出"
+    ]
+  },
+  "risks": [
+    {
+      "id": "R-01",
+      "level": "medium",
+      "summary": "检测到敏感字段关键词",
+      "evidence": "命中规则: \\b(token|secret|api[_-]?key|password)\\b",
+      "mitigation": "执行前增加人工确认，并限制危险参数。"
+    }
+  ],
+  "customization_points": [
+    {
+      "id": "CP-01",
+      "type": "trigger",
+      "location": "SKILL.md frontmatter.description",
+      "change_goal": "按业务改触发语义和适用场景",
+      "risk_note": "描述过泛可能误触发，过窄可能不触发。"
+    },
+    {
+      "id": "CP-02",
+      "type": "workflow",
+      "location": "SKILL.md markdown body",
+      "change_goal": "调整步骤顺序、确认点和失败处理",
+      "risk_note": "流程改动可能破坏原有成功路径。"
+    },
+    {
+      "id": "CP-03",
+      "type": "template",
+      "location": "templates/* 或正文示例块",
+      "change_goal": "替换输出格式为业务需要的模板",
+      "risk_note": "模板字段不一致会导致下游解析失败。"
+    }
+  ]
+}
